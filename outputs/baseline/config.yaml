@@ -1,0 +1,8 @@
+training:
+  epoch_count: 5
+  batch_size: 64
+  learning_rate: 0.001
+  validation_fraction: 0.2
+
+evaluation:
+  batch_size: 64

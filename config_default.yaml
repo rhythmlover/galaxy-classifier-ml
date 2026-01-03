@@ -1,0 +1,8 @@
+training:
+  epoch_count: 5            # 5~12 epochs is the range of epochs I used during testing (5 is recommended to replicate report results)
+  batch_size: 64            # 64 is the default batch size used in the report
+  learning_rate: 0.001      # 0.001 is the default learning rate used in the report
+  validation_fraction: 0.2  # Fraction of training data used for validation (20% default to replicate report results)
+
+evaluation:
+  batch_size: 64
